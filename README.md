@@ -9,6 +9,7 @@ Each guide explains what the record does, how to look it up with `dig` (macOS an
 - [SPF](spf.md): which servers may send email for your domain
 - [DKIM](dkim.md): signing each message so it can be checked
 - [DMARC](dmarc.md): what receivers should do with mail that fails, and where to send reports
+- [Reading DMARC reports](dmarc-reports.md): what an aggregate report contains, why one message can show pass and fail, and what to do about senders you don't recognise
 - [FAQ](faq.md): short answers on business email and WordPress security, plus a few on hosting
 
 ## Which order should I set them up in?
